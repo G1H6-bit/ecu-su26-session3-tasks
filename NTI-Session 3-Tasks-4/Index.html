@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+   function greet(name, callback) {
+
+    console.log("Hello " + name);
+
+    callback();
+
+}
+
+function bye() {
+    console.log("Goodbye");
+}
+
+greet("Ahmed", bye);
+
+
+function calculate(a, b, operation) {
+
+    operation(a, b);
+
+}
+
+function add(x, y) {
+    console.log(x + y);
+}
+
+calculate(5, 3, add);
+
+
+
+function loadData(callback) {
+
+    console.log("Loading...");
+
+    setTimeout(function () {
+
+        console.log("Data Loaded");
+
+        callback();
+
+    }, 2000);
+
+}
+
+function finish() {
+    console.log("Finished");
+}
+
+loadData(finish);
+
+
+
+function login(callback) {
+
+    console.log("Logging in...");
+
+    setTimeout(function () {
+
+        console.log("Login Successful");
+
+        callback();
+
+    }, 2000);
+
+}
+
+function dashboard() {
+    console.log("Welcome to Dashboard");
+}
+
+login(dashboard);
+
+
+</script>
+</html>
